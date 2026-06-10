@@ -1,0 +1,29 @@
+# Security & Auth
+cryptography==46.0.3
+bcrypt==4.0.1
+passlib[bcrypt]==1.7.4
+python-jose==3.5.0
+
+
+# Framework & Server
+fastapi==0.121.2
+uvicorn==0.38.0
+
+# Database & ORM
+sqlalchemy==2.0.44
+psycopg2-binary==2.9.11
+
+# Validation & Settings
+pydantic==2.12.5
+pydantic-settings==2.6.1
+email-validator==2.1.0
+
+# Environment
+python-dotenv==1.0.1
+
+pyjwt==2.10.1
+dotenv==0.9.9
+APScheduler==3.11.1
+
+#utils
+phonenumbers==8.13.50
